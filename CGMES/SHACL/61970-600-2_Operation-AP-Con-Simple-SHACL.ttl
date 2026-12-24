@@ -296,11 +296,6 @@ op:AccumulatorLimitSet.Measurements-cardinality
         sh:path         cim:AccumulatorLimitSet.Measurements ;
         sh:severity     sh:Violation .
 
-op:Measurement.Terminal-valueTypeNodeShape
-        rdf:type        sh:NodeShape ;
-        sh:property     op:Measurement.Terminal-valueType ;
-        sh:targetClass  cim:Accumulator , cim:Analog , cim:Discrete , cim:StringMeasurement .
-
 op:AnalogLimit.LimitSet-cardinality
         rdf:type        sh:PropertyShape ;
         sh:description  "This constraint validates the cardinality of the association at the used direction." ;
@@ -505,18 +500,6 @@ op:AccumulatorValue.Accumulator-cardinality
         sh:name         "AccumulatorValue.Accumulator-cardinality" ;
         sh:order        0 ;
         sh:path         cim:AccumulatorValue.Accumulator ;
-        sh:severity     sh:Violation .
-
-op:Measurement.Terminal-valueType
-        rdf:type        sh:PropertyShape ;
-        sh:description  "This constraint validates the value type of the association at the used direction." ;
-        sh:group        op:AssociationsGroup ;
-        sh:in           () ;
-        sh:message      "One of the following occurs: 1) The value type is not IRI; 2) The value type is not the right class." ;
-        sh:name         "Measurement.Terminal-valueType" ;
-        sh:nodeKind     sh:IRI ;
-        sh:order        4 ;
-        sh:path         ( cim:Measurement.Terminal rdf:type ) ;
         sh:severity     sh:Violation .
 
 op:MeasurementValue.MeasurementValueSource-cardinality
